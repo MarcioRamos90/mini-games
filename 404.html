@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página não encontrada</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #1B1230;
+    --panel: #251A3F;
+    --ink: #F3EAD8;
+    --ink-dim: #C9BEDD;
+    --flash: #FFB648;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    min-height:100vh;
+    background:
+      radial-gradient(circle at 20% 10%, #33245a55 0%, transparent 45%),
+      radial-gradient(circle at 85% 85%, #1a3d3a55 0%, transparent 50%),
+      var(--bg);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:48px 24px;
+  }
+  .code{
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--flash);
+    margin-bottom:12px;
+  }
+  h1{
+    font-family:'Fraunces',serif;
+    font-weight:700;
+    font-size:clamp(32px,6vw,52px);
+    margin:0 0 12px;
+    letter-spacing:-0.01em;
+  }
+  p{ color:var(--ink-dim); font-size:16px; line-height:1.6; max-width:440px; margin:0 0 32px; }
+  a.btn{
+    background:var(--flash);
+    color:#241505;
+    text-decoration:none;
+    padding:14px 24px;
+    border-radius:12px;
+    font-family:'Fraunces',serif;
+    font-weight:700;
+    font-size:16px;
+    transition:filter .15s ease;
+  }
+  a.btn:hover{ filter:brightness(1.08); }
+</style>
+</head>
+<body>
+  <span class="code">erro 404</span>
+  <h1>Essa página sumiu.</h1>
+  <p>O link pode estar quebrado ou a página foi movida. Que tal voltar e escolher um jogo?</p>
+  <a class="btn" href="/">Voltar pra plataforma</a>
+</body>
+</html>
